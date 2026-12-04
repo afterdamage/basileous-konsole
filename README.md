@@ -41,3 +41,7 @@ The schemes are generated from the palette in `tools/generate.py`. After you edi
 ```bash
 python3 tools/generate.py
 ```
+
+## License
+
+MIT — see [LICENSE](LICENSE).
